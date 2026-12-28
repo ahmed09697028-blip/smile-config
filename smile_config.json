@@ -1,13 +1,13 @@
-{
-  "اسم_المطعم": "Smile ☺️",
-  "الموقع": "العيلفون الشرقي قرب الساحة الكبيرة",
-  "حساب_بنكك": "",
-  "رقم_واتساب": "",
-  "بيانات_qr": "",
-  "رسوم_التوصيل": 1500,
-  "القائمة": {
-    "طعام": [],
-    "وجبات": [],
-    "مشروبات": []
-  }
-}
+<smile_config>
+  <name>Smile ☺️</name>
+  <location>Al-Eilafoun Al-Sharig, near Big Square</location>
+  <bankak_account></bankak_account>
+  <whatsapp_number></whatsapp_number>
+  <qr_payload></qr_payload>
+  <delivery_fee>1500</delivery_fee>
+  <menu>
+    <food />
+    <meals />
+    <drinks />
+  </menu>
+</smile_config>
